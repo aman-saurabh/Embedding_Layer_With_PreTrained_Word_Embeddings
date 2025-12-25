@@ -1,0 +1,97 @@
+# ================================
+# Python cache & compiled files
+# ================================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# ================================
+# Virtual environments
+# ================================
+venv/
+env/
+.venv/
+ENV/
+
+# ================================
+# IDEs & Editors
+# ================================
+.vscode/
+.idea/
+.spyderproject
+.spyproject
+*.swp
+
+# ================================
+# Jupyter Notebook
+# ================================
+.ipynb_checkpoints/
+
+# ================================
+# OS-specific files
+# ================================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ================================
+# Logs & outputs
+# ================================
+*.log
+logs/
+tensorboard_logs/
+runs/
+
+# ================================
+# Model artifacts
+# ================================
+*.keras
+*.ckpt
+*.ckpt.*
+*.pb
+saved_model/
+checkpoints/
+
+# ================================
+# Dataset files (usually large)
+# ================================
+data/
+dataset/
+datasets/
+*.csv
+*.tsv
+*.json
+*.zip
+
+# ================================
+# Experiment outputs
+# ================================
+outputs/
+results/
+predictions/
+
+# ================================
+# Environment variables
+# ================================
+.env
+.env.*
+
+# ================================
+# Build & packaging
+# ================================
+build/
+dist/
+*.egg-info/
+
+# ================================
+# Coverage & testing
+# ================================
+.coverage
+htmlcov/
+.pytest_cache/
+
+# ================================
+# Misc
+# ================================
+*.tmp
+*.bak
